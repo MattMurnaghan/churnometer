@@ -36,4 +36,5 @@ yellowbrick
 Jinja2
 MarkupSafe
 protobuf
+jupyter
 ipywidgets
